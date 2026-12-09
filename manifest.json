@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.16",
+      "version": "1.0.17",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -25,16 +25,16 @@
       },
       "versions": [
         {
-          "version": "1.0.16",
+          "version": "1.0.17",
           "notes": {
             "ko": "먼저 설치하세요. 이어서 아래 도구를 모두 설치하고 U4A Workspace 에 연결해야 사용할 수 있습니다.",
             "en": "Install this first. Then install all of the tools below and connect U4A Workspace to use it."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Setup-1.0.16.exe",
+            "fileName": "U4A-AI-Agents-Setup-1.0.17.exe",
             "sizeMb": 377.8,
-            "sha256": "2ab9bf838ee8c49235dccff81d81ec15146f722d4c2e4f3fb2a7d62c94af7413",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.16/U4A-AI-Agents-Setup-1.0.16.exe"
+            "sha256": "d6387879c2ee85f2a7d95d482ea1fd377528c43547220cbfefbcc17b7583dc0f",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.17/U4A-AI-Agents-Setup-1.0.17.exe"
           }
         }
       ]
