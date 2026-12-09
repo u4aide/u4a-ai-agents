@@ -7,6 +7,15 @@
  *   색 · 글꼴 값(@theme)과, 여러 곳이 같이 쓰는 묶음(@utility + @apply)만 둔다
  */
 @import "tailwindcss" source(none);
+
+/* 폐쇄망에서는 웹에서 글꼴을 받을 수 없고, PC 에 Pretendard 가 없으면 글꼴이 달라 보이므로 파일을 함께 둔다 (SIL OFL 1.1, assets/fonts/Pretendard-OFL-LICENSE.txt) */
+@font-face {
+    font-family: "Pretendard";
+    font-weight: 45 920;
+    font-style: normal;
+    font-display: swap;
+    src: url("./fonts/PretendardVariable.woff2") format("woff2-variations");
+}
 @source "../index.html";
 @source "../assets/app.js";
 
