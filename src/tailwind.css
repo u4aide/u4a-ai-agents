@@ -35,7 +35,7 @@
 
     /* 웹폰트를 내려받지 않고 PC 에 있는 글꼴만 쓴다. 한글은 serif 에서도 고딕으로 떨어지게 한다 */
     --font-sans: "Pretendard", system-ui, "Segoe UI", "Malgun Gothic", sans-serif;
-    --font-serif: Georgia, "Times New Roman", "Pretendard", "Malgun Gothic", serif;
+    --font-serif: "Pretendard", system-ui, "Segoe UI", "Malgun Gothic", sans-serif;
 }
 
 /* 다크 테마는 색 값만 갈아 끼운다. <html data-theme> 전환은 assets/theme.js 담당 */
