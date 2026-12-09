@@ -7,8 +7,8 @@
       "id": "u4a-ai-agents-app",
       "category": "app",
       "categoryLabel": {
-        "ko": "U4A AI Agents 앱",
-        "en": "U4A AI Agents App"
+        "ko": "1번 · U4A AI Agents 앱 설치",
+        "en": "Step 1 · Install the U4A AI Agents app"
       },
       "version": "1.0.x",
       "tier": "required",
@@ -39,8 +39,8 @@
       "id": "u4a-sap-abap",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.8.26",
       "tier": "required",
@@ -75,8 +75,8 @@
       "id": "u4a-sap-ui5",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.9.10",
       "tier": "required",
@@ -111,8 +111,8 @@
       "id": "u4a-sap-adt",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.8.37",
       "tier": "required",
@@ -147,8 +147,8 @@
       "id": "u4a-sap-adt-debugger",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.2.37",
       "tier": "required",
@@ -183,8 +183,8 @@
       "id": "u4a-sap-gui",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.8.27",
       "tier": "required",
@@ -219,8 +219,8 @@
       "id": "u4a-sap-knowledge",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.1.1",
       "tier": "required",
@@ -255,8 +255,8 @@
       "id": "u4a-runtime",
       "category": "tool",
       "categoryLabel": {
-        "ko": "도구 (앱 사용에 모두 필요)",
-        "en": "Tools (all required to use the app)"
+        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
+        "en": "Step 2 · Install the tools (all of the tools below)"
       },
       "version": "0.1.1",
       "tier": "required",

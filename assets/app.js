@@ -21,14 +21,14 @@
 
 const I18N = {
     ko: {
-        heading: "어떤 설치 파일이 필요하세요?",
-        subtitle: "U4A AI Agents 앱과 도구 다운로드 포털",
+        heading: "설치 순서",
+        subtitle: "1번 앱을 설치하고, 2번 도구를 모두 설치하세요",
         infocg: "INFOCG 홈페이지",
         u4aSite: "U4A 공식 사이트",
         releases: "전체 릴리즈",
         themeLight: "화이트",
         themeDark: "다크",
-        notice: "인터넷이 되는 PC 에서 필요한 파일을 받아 사내 파일 서버에 올려 두면, 사용자 PC 는 그 파일로 설치할 수 있습니다. 앱은 모든 도구가 설치되어야 사용할 수 있습니다. 받은 파일은 SHA-256 값으로 확인할 수 있습니다.",
+        notice: "앱은 모든 도구가 설치되고 U4A Workspace 에 연결되어야 사용할 수 있습니다. 인터넷이 되는 PC 에서 파일을 받아 사내 파일 서버에 올려 두면, 사용자 PC 는 그 파일로 설치할 수 있습니다. 받은 파일은 SHA-256 값으로 확인할 수 있습니다.",
         search: "설치 파일 검색",
         searchPh: "이름, 기능 검색...",
         category: "대분류",
@@ -57,14 +57,14 @@ const I18N = {
         tiers: { required: "필수", light: "경량", standard: "고품질", high: "최고사양" }
     },
     en: {
-        heading: "Which installer do you need?",
-        subtitle: "U4A AI Agents app and tools download portal",
+        heading: "Installation order",
+        subtitle: "Install the app first (step 1), then every tool (step 2)",
         infocg: "INFOCG Website",
         u4aSite: "U4A Official",
         releases: "All Releases",
         themeLight: "Light",
         themeDark: "Dark",
-        notice: "Download the files on an internet-connected PC and place them on your intranet file server; user PCs can install from there. The app needs every tool installed before it can be used. Downloaded files can be verified with their SHA-256 value.",
+        notice: "The app can only be used once every tool is installed and U4A Workspace is connected. Download the files on an internet-connected PC and place them on your intranet file server; user PCs can install from there. Downloaded files can be verified with their SHA-256 value.",
         search: "Search installers",
         searchPh: "Search by name or feature...",
         category: "Category",
