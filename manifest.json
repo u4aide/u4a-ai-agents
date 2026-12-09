@@ -46,7 +46,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.8.26",
+      "version": "0.8.27",
       "tier": "required",
       "label": {
         "ko": "SAP ABAP 도구",
@@ -61,16 +61,16 @@
       },
       "versions": [
         {
-          "version": "0.8.26",
+          "version": "0.8.27",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.26.exe",
+            "fileName": "U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.27.exe",
             "sizeMb": 223.8,
-            "sha256": "3e9b450e495d74f362bc0206745b88c02cfec9c69de5cd39ca4bca140a47b4b3",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-abap-v0.8.26/U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.26.exe"
+            "sha256": "e14eda0951711df714a3e55b1f74db63b0746bd30ccdffa311e8d0439e8b01dc",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-abap-v0.8.27/U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.27.exe"
           }
         }
       ]
@@ -82,7 +82,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.9.10",
+      "version": "0.9.11",
       "tier": "required",
       "label": {
         "ko": "SAP UI5 도구",
@@ -97,16 +97,16 @@
       },
       "versions": [
         {
-          "version": "0.9.10",
+          "version": "0.9.11",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.10.exe",
+            "fileName": "U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.11.exe",
             "sizeMb": 41.4,
-            "sha256": "f59f8d41233c4b35e4d974b506bc41d5f613653d7cd7aedb6f5dc0f628fe9850",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-ui5-v0.9.10/U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.10.exe"
+            "sha256": "4bf3f7f20f7582262e8e1b757290b3571a7cf9df071505c1e266554a7406ae51",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-ui5-v0.9.11/U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.11.exe"
           }
         }
       ]
@@ -154,7 +154,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.2.37",
+      "version": "0.2.38",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 디버거 도구",
@@ -169,16 +169,16 @@
       },
       "versions": [
         {
-          "version": "0.2.37",
+          "version": "0.2.38",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.37.exe",
+            "fileName": "U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.38.exe",
             "sizeMb": 109.9,
-            "sha256": "7c161303e50ee941c91d58aa1a0bb955357b6202fb70f0a1a62bc66716adecf1",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-debugger-v0.2.37/U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.37.exe"
+            "sha256": "11b8b36443ad185a6fab5314443d5f3d2e9d45f657177c36dac79b1d5d6aefa1",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-debugger-v0.2.38/U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.38.exe"
           }
         }
       ]
@@ -190,7 +190,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.8.27",
+      "version": "0.8.28",
       "tier": "required",
       "label": {
         "ko": "SAP GUI 도구",
@@ -205,16 +205,16 @@
       },
       "versions": [
         {
-          "version": "0.8.27",
+          "version": "0.8.28",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.27.exe",
+            "fileName": "U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.28.exe",
             "sizeMb": 55.9,
-            "sha256": "33d15d16d9b28a7f0d8581be5934512bdd55f804ee3d80e092fc8aa0b6e04558",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-gui-v0.8.27/U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.27.exe"
+            "sha256": "3a5895c6350e3d11ff374a84c47157f579b1c661e5fe58d397036b8abc4e19a5",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-gui-v0.8.28/U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.28.exe"
           }
         }
       ]
@@ -226,7 +226,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "tier": "required",
       "label": {
         "ko": "SAP 지식 도구",
@@ -241,16 +241,16 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
+          "version": "0.1.2",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.1.exe",
-            "sizeMb": 25.2,
-            "sha256": "564a71004a3723d7882e8ba9a367dc52629b9910eb4fc1acf3681bddfab905ac",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.1/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.1.exe"
+            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.2.exe",
+            "sizeMb": 25.3,
+            "sha256": "9f0da65b71856998dafc66be35bab84c21dae9ddc1a755fb6d0881ef0e68c9c2",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.2/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.2.exe"
           }
         }
       ]
@@ -262,7 +262,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "tier": "required",
       "label": {
         "ko": "U4A 실행 환경 도구",
@@ -277,16 +277,16 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
+          "version": "0.1.2",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.1.exe",
-            "sizeMb": 25.2,
-            "sha256": "33b998148deedab2c4b158fa717907a3ed23c4c9979160e732dfc68209425107",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.1/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.1.exe"
+            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.2.exe",
+            "sizeMb": 25.3,
+            "sha256": "456fa5532ec9c1a452c0973cbd64913f8adef941c0f33a113c6917dceff183a4",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.2/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.2.exe"
           }
         }
       ]
