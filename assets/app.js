@@ -28,7 +28,7 @@ const I18N = {
         releases: "전체 릴리즈",
         themeLight: "화이트",
         themeDark: "다크",
-        notice: "앱은 모든 도구가 설치되고 U4A Workspace 에 연결되어야 사용할 수 있습니다. 인터넷이 되는 PC 에서 파일을 받아 사내 파일 서버에 올려 두면, 사용자 PC 는 그 파일로 설치할 수 있습니다. 받은 파일은 SHA-256 값으로 확인할 수 있습니다.",
+        notice: "앱은 모든 도구가 설치되고 U4A Workspace 에 연결되어야 사용할 수 있습니다. 받은 파일은 SHA-256 값으로 확인할 수 있습니다.",
         search: "설치 파일 검색",
         searchPh: "이름, 기능 검색...",
         category: "대분류",
@@ -64,7 +64,7 @@ const I18N = {
         releases: "All Releases",
         themeLight: "Light",
         themeDark: "Dark",
-        notice: "The app can only be used once every tool is installed and U4A Workspace is connected. Download the files on an internet-connected PC and place them on your intranet file server; user PCs can install from there. Downloaded files can be verified with their SHA-256 value.",
+        notice: "The app can only be used once every tool is installed and U4A Workspace is connected. Downloaded files can be verified with their SHA-256 value.",
         search: "Search installers",
         searchPh: "Search by name or feature...",
         category: "Category",
@@ -275,7 +275,7 @@ function renderSpecList(requirements) {
     ).join("");
 }
 
-// 폐쇄망에서 파일 서버를 거쳐 옮긴 설치 파일이 그대로인지 확인할 수 있도록 해시를 보여 준다
+// 내려받은 설치 파일이 그대로인지 확인할 수 있도록 해시를 보여 준다
 function renderHash(version) {
     let hash = version.download && version.download.sha256;
 
