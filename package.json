@@ -1,0 +1,13 @@
+{
+  "name": "u4a-ws-plugins-portal",
+  "private": true,
+  "description": "U4A Workspace 플러그인 다운로드 포털 (Tailwind CSS 를 CDN 없이 로컬에서 빌드)",
+  "scripts": {
+    "build": "tailwindcss -i ./src/tailwind.css -o ./assets/tailwind.css --minify",
+    "watch": "tailwindcss -i ./src/tailwind.css -o ./assets/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

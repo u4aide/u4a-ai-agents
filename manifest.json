@@ -1,0 +1,291 @@
+{
+  "schemaVersion": "1.1.0",
+  "repository": "https://github.com/u4aide/u4a-ai-agents",
+  "updatedAt": "2026-12-09",
+  "plugins": [
+    {
+      "id": "u4a-ai-agents-app",
+      "category": "app",
+      "categoryLabel": {
+        "ko": "U4A AI Agents 앱",
+        "en": "U4A AI Agents App"
+      },
+      "version": "1.0.x",
+      "tier": "required",
+      "label": {
+        "ko": "U4A AI Agents 앱",
+        "en": "U4A AI Agents App"
+      },
+      "description": {
+        "ko": "U4A AI Agents 메인 앱. 아래 도구를 모두 설치하고 U4A Workspace 에 연결해야 사용할 수 있습니다.",
+        "en": "The U4A AI Agents main app. All tools below must be installed and U4A Workspace connected before it can be used."
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "1.0.x",
+          "comingSoon": true,
+          "notes": {
+            "ko": "새 설치 파일을 만든 뒤 게시됩니다.",
+            "en": "Will be published once the new installer is built."
+          },
+          "download": {}
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-abap",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.8.26",
+      "tier": "required",
+      "label": {
+        "ko": "SAP ABAP 도구",
+        "en": "SAP ABAP Tool"
+      },
+      "description": {
+        "ko": "에이전트가 SAP ABAP 코드를 다룰 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses to work with SAP ABAP code"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.8.26",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.26.exe",
+            "sizeMb": 223.8,
+            "sha256": "3e9b450e495d74f362bc0206745b88c02cfec9c69de5cd39ca4bca140a47b4b3",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-abap-v0.8.26/U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.26.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-ui5",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.9.10",
+      "tier": "required",
+      "label": {
+        "ko": "SAP UI5 도구",
+        "en": "SAP UI5 Tool"
+      },
+      "description": {
+        "ko": "에이전트가 SAP UI5 화면과 API 정보를 다룰 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses for SAP UI5 screens and API information"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.9.10",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.10.exe",
+            "sizeMb": 41.4,
+            "sha256": "f59f8d41233c4b35e4d974b506bc41d5f613653d7cd7aedb6f5dc0f628fe9850",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-ui5-v0.9.10/U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.10.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-adt",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.8.37",
+      "tier": "required",
+      "label": {
+        "ko": "SAP ADT 도구",
+        "en": "SAP ADT Tool"
+      },
+      "description": {
+        "ko": "에이전트가 SAP 서버의 개체를 읽고 쓰는 데 쓰는 ADT 도구와 스킬",
+        "en": "ADT tools and skills the agent uses to read and write objects on the SAP server"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.8.37",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.37.exe",
+            "sizeMb": 118.7,
+            "sha256": "dd2cbb085f9949be5c20c2a1c6f19225da19faba9dcef6fb9f04c128c1d6e77d",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.37/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.37.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-adt-debugger",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.2.37",
+      "tier": "required",
+      "label": {
+        "ko": "SAP ADT 디버거 도구",
+        "en": "SAP ADT Debugger Tool"
+      },
+      "description": {
+        "ko": "에이전트가 ABAP 디버깅 세션을 다룰 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses for ABAP debugging sessions"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.2.37",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.37.exe",
+            "sizeMb": 109.9,
+            "sha256": "7c161303e50ee941c91d58aa1a0bb955357b6202fb70f0a1a62bc66716adecf1",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-debugger-v0.2.37/U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.37.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-gui",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.8.27",
+      "tier": "required",
+      "label": {
+        "ko": "SAP GUI 도구",
+        "en": "SAP GUI Tool"
+      },
+      "description": {
+        "ko": "에이전트가 SAP GUI 화면을 확인할 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses to look at SAP GUI screens"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.8.27",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.27.exe",
+            "sizeMb": 55.9,
+            "sha256": "33d15d16d9b28a7f0d8581be5934512bdd55f804ee3d80e092fc8aa0b6e04558",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-gui-v0.8.27/U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.27.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-sap-knowledge",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.1.1",
+      "tier": "required",
+      "label": {
+        "ko": "SAP 지식 도구",
+        "en": "SAP Knowledge Tool"
+      },
+      "description": {
+        "ko": "에이전트가 SAP 업무 지식을 찾아볼 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses to look up SAP business knowledge"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.1.exe",
+            "sizeMb": 25.2,
+            "sha256": "564a71004a3723d7882e8ba9a367dc52629b9910eb4fc1acf3681bddfab905ac",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.1/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.1.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-runtime",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "도구 (앱 사용에 모두 필요)",
+        "en": "Tools (all required to use the app)"
+      },
+      "version": "0.1.1",
+      "tier": "required",
+      "label": {
+        "ko": "U4A 실행 환경 도구",
+        "en": "U4A Runtime Tool"
+      },
+      "description": {
+        "ko": "에이전트가 U4A 실행 환경의 서버 API 정보를 찾아볼 때 쓰는 도구와 스킬",
+        "en": "Tools and skills the agent uses to look up U4A runtime server API information"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "notes": {
+            "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
+            "en": "A tool that must be installed to use the app."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.1.exe",
+            "sizeMb": 25.2,
+            "sha256": "33b998148deedab2c4b158fa717907a3ed23c4c9979160e732dfc68209425107",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.1/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.1.exe"
+          }
+        }
+      ]
+    }
+  ]
+}

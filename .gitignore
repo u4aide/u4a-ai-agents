@@ -1,0 +1,10 @@
+# Binaries, installers, and model weights belong in GitHub Releases (not git commits)
+*.exe
+*.dll
+*.onnx
+*.gguf
+*.zip
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
