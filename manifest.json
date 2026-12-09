@@ -114,7 +114,7 @@
         "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
         "en": "Step 2 · Install the tools (all of the tools below)"
       },
-      "version": "0.8.37",
+      "version": "0.8.38",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 도구",
@@ -129,16 +129,16 @@
       },
       "versions": [
         {
-          "version": "0.8.37",
+          "version": "0.8.38",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
             "en": "A tool that must be installed to use the app."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.37.exe",
-            "sizeMb": 118.7,
-            "sha256": "dd2cbb085f9949be5c20c2a1c6f19225da19faba9dcef6fb9f04c128c1d6e77d",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.37/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.37.exe"
+            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.38.exe",
+            "sizeMb": 118.6,
+            "sha256": "607d955862e452fca73502ca5be6d51cd5a6ff7c65543f6e5924c3830eb09ef6",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.38/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.38.exe"
           }
         }
       ]
