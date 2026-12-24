@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repository": "https://github.com/u4aide/u4a-ai-agents",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-25",
   "plugins": [
     {
       "id": "u4a-ai-agents-app",
@@ -10,20 +10,33 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.17",
+      "version": "1.0.30",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
         "en": "U4A AI Agents App"
       },
       "description": {
-        "ko": "U4A AI Agents 메인 앱. 아래 도구를 모두 설치하고 U4A Workspace 에 연결해야 사용할 수 있습니다.",
-        "en": "The U4A AI Agents main app. All tools below must be installed and U4A Workspace connected before it can be used."
+        "ko": "U4A AI Agents 메인 앱. 설치한 뒤 앱을 열고 [도구 모두 설치]를 누르면 필요한 도구가 한 번에 설치됩니다. U4A Workspace 에 연결해야 사용할 수 있습니다.",
+        "en": "The U4A AI Agents main app. After installing it, open the app and press [도구 모두 설치] (Install all tools) to install every tool it needs at once. U4A Workspace must be connected before it can be used."
       },
       "requirements": {
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.30",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.30.exe",
+            "sizeMb": 448.4,
+            "sha256": "a709abef2cc4c44995d5453d4db7caa2fd879c27daca42474cfe9770dd007017",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.30/U4A-AI-Agents-Setup-1.0.30.exe"
+          }
+        },
         {
           "version": "1.0.17",
           "notes": {
@@ -43,10 +56,10 @@
       "id": "u4a-sap-abap",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.27",
+      "version": "0.8.28",
       "tier": "required",
       "label": {
         "ko": "SAP ABAP 도구",
@@ -60,6 +73,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.28",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.28.exe",
+            "sizeMb": 224.4,
+            "sha256": "2f1e462a888e4ebf45249bb313a54006146bb96bbdbc996e9d24f28f40320300",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-abap-v0.8.28/U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.28.exe"
+          }
+        },
         {
           "version": "0.8.27",
           "notes": {
@@ -79,10 +105,10 @@
       "id": "u4a-sap-ui5",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.9.11",
+      "version": "0.9.12",
       "tier": "required",
       "label": {
         "ko": "SAP UI5 도구",
@@ -96,6 +122,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.9.12",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.12.exe",
+            "sizeMb": 42,
+            "sha256": "7d74b9658b9362e7e3b9e329c03b6eea5d6d77f794cf623c1c3ac5e3572f35fb",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-ui5-v0.9.12/U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.12.exe"
+          }
+        },
         {
           "version": "0.9.11",
           "notes": {
@@ -115,10 +154,10 @@
       "id": "u4a-sap-adt",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.38",
+      "version": "0.8.39",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 도구",
@@ -132,6 +171,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.39",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.39.exe",
+            "sizeMb": 119,
+            "sha256": "47f870f150e2e909fa07c16e009bfff43168e578ccb88892e0046615d68dfe9f",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.39/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.39.exe"
+          }
+        },
         {
           "version": "0.8.38",
           "notes": {
@@ -151,10 +203,10 @@
       "id": "u4a-sap-adt-debugger",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.2.38",
+      "version": "0.2.39",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 디버거 도구",
@@ -168,6 +220,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.2.39",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.39.exe",
+            "sizeMb": 110,
+            "sha256": "15595efa41ce76c89159dd7f77dcc1f20311fbbcf857db52a4048b7a4e7cb4e0",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-debugger-v0.2.39/U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.39.exe"
+          }
+        },
         {
           "version": "0.2.38",
           "notes": {
@@ -187,10 +252,10 @@
       "id": "u4a-sap-gui",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.28",
+      "version": "0.8.29",
       "tier": "required",
       "label": {
         "ko": "SAP GUI 도구",
@@ -204,6 +269,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.29",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.29.exe",
+            "sizeMb": 53.9,
+            "sha256": "dcde6f0369831c1add25e227efd12428bd27e51723aa607fc5e62be7bb55f2be",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-gui-v0.8.29/U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.29.exe"
+          }
+        },
         {
           "version": "0.8.28",
           "notes": {
@@ -223,10 +301,10 @@
       "id": "u4a-sap-knowledge",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.2",
+      "version": "0.1.3",
       "tier": "required",
       "label": {
         "ko": "SAP 지식 도구",
@@ -240,6 +318,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.3",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.3.exe",
+            "sizeMb": 25.4,
+            "sha256": "471c11f73e2fd353165d2ee6f07c019343d8b421c7c62f7ec2a8805a7a8c0295",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.3/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.3.exe"
+          }
+        },
         {
           "version": "0.1.2",
           "notes": {
@@ -259,10 +350,10 @@
       "id": "u4a-runtime",
       "category": "tool",
       "categoryLabel": {
-        "ko": "2번 · 도구 설치 (아래 도구를 모두 설치)",
-        "en": "Step 2 · Install the tools (all of the tools below)"
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.2",
+      "version": "0.1.3",
       "tier": "required",
       "label": {
         "ko": "U4A 실행 환경 도구",
@@ -277,6 +368,19 @@
       },
       "versions": [
         {
+          "version": "0.1.3",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.3.exe",
+            "sizeMb": 25.4,
+            "sha256": "3706694d872282ff952557410ccf909e66643bab7fc2de1176b9f876be5e1da4",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.3/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.3.exe"
+          }
+        },
+        {
           "version": "0.1.2",
           "notes": {
             "ko": "앱을 사용하려면 설치해야 하는 도구입니다.",
@@ -287,6 +391,77 @@
             "sizeMb": 25.3,
             "sha256": "456fa5532ec9c1a452c0973cbd64913f8adef941c0f33a113c6917dceff183a4",
             "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.2/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.2.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-design-doc",
+      "category": "tool",
+      "categoryLabel": {
+        "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
+        "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
+      },
+      "version": "0.1.1",
+      "tier": "required",
+      "label": {
+        "ko": "설계서 문서 도구",
+        "en": "Design Document Tool"
+      },
+      "description": {
+        "ko": "설계서를 워드·엑셀·파워포인트로 내려받고, 설계서 파일을 첨부할 때 쓰는 도구",
+        "en": "Used to download a design document as Word, Excel or PowerPoint and to attach a specification file"
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Design-Document-Agent-Setup-v0.1.1.exe",
+            "sizeMb": 31.4,
+            "sha256": "32e188bf6cae4b848a46b713ca7eb9fdf05aece9b44c78fb3a7482e20250b04b",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-design-doc-v0.1.1/U4A-AI-Agents-Design-Document-Agent-Setup-v0.1.1.exe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u4a-ai-agents-upgrade-file",
+      "category": "offline",
+      "categoryLabel": {
+        "ko": "인터넷이 안 되는 PC의 업그레이드",
+        "en": "Upgrade a PC without internet"
+      },
+      "version": "1.0.30",
+      "label": {
+        "ko": "업그레이드 파일",
+        "en": "Upgrade file"
+      },
+      "description": {
+        "ko": "이미 설치해 쓰는 PC에서만 씁니다. 이 파일을 옮긴 뒤 앱의 설정 > 업그레이드 > [파일로 업그레이드]에서 고르세요. 앱과 도구가 모두 들어 있습니다.",
+        "en": "Only for a PC that already has the app. Copy this file to it, then choose it in Settings > Upgrade > Upgrade from a file. It contains the app and all tools."
+      },
+      "requirements": {
+        "os": "Windows 10/11 64-bit"
+      },
+      "versions": [
+        {
+          "version": "1.0.30",
+          "notes": {
+            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
+            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.30-1.u4aupgrade",
+            "sizeMb": 1079.8,
+            "sha256": "c6700cab17079637ba58e333e9c870c4ab22e934ba5bdf8a8ff2cfba7d16014b",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-1/U4A-AI-Agents-Upgrade-1.0.30-1.u4aupgrade"
           }
         }
       ]

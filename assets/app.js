@@ -22,7 +22,7 @@
 const I18N = {
     ko: {
         heading: "설치 순서",
-        subtitle: "1번 앱을 설치하고, 2번 도구를 모두 설치하세요",
+        subtitle: "1번 앱을 설치하고 열면, 2번 도구는 앱에서 한 번에 설치됩니다",
         infocg: "INFOCG 홈페이지",
         u4aSite: "U4A 공식 사이트",
         releases: "전체 릴리즈",
@@ -58,7 +58,7 @@ const I18N = {
     },
     en: {
         heading: "Installation order",
-        subtitle: "Install the app first (step 1), then every tool (step 2)",
+        subtitle: "Install and open the app (step 1); it then installs every tool for you (step 2)",
         infocg: "INFOCG Website",
         u4aSite: "U4A Official",
         releases: "All Releases",
