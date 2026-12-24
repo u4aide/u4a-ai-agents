@@ -435,8 +435,8 @@
       "id": "u4a-ai-agents-upgrade-file",
       "category": "offline",
       "categoryLabel": {
-        "ko": "인터넷이 안 되는 PC의 업그레이드",
-        "en": "Upgrade a PC without internet"
+        "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
+        "en": "Install or upgrade a PC without internet"
       },
       "version": "1.0.30",
       "label": {
@@ -444,8 +444,8 @@
         "en": "Upgrade file"
       },
       "description": {
-        "ko": "이미 설치해 쓰는 PC에서만 씁니다. 이 파일을 옮긴 뒤 앱의 설정 > 업그레이드 > [파일로 업그레이드]에서 고르세요. 앱과 도구가 모두 들어 있습니다.",
-        "en": "Only for a PC that already has the app. Copy this file to it, then choose it in Settings > Upgrade > Upgrade from a file. It contains the app and all tools."
+        "ko": "인터넷이 안 되는 PC로 옮겨서 쓰는 파일입니다. 앱과 도구가 모두 들어 있습니다. 처음 설치하는 PC: 1번 앱을 먼저 설치하고 연 뒤, 안내 화면의 [파일로 설치]에서 이 파일을 고르세요. 쓰고 있는 PC: 설정 > 업그레이드 > [파일로 업그레이드]에서 고르세요.",
+        "en": "Copy this file to a PC without internet. It contains the app and all tools. First install: install and open the app (step 1), then choose this file with the install-from-file button on the tools screen. PC already in use: Settings > Upgrade > Upgrade from a file."
       },
       "requirements": {
         "os": "Windows 10/11 64-bit"
