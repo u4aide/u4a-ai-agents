@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repository": "https://github.com/u4aide/u4a-ai-agents",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "plugins": [
     {
       "id": "u4a-ai-agents-app",
@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.30",
+      "version": "1.0.31",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.31",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.31.exe",
+            "sizeMb": 448.4,
+            "sha256": "e50254b37ee41be088e4ee54c8835cc87451d724d8e35e314687e2dbf5cc70d9",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.31/U4A-AI-Agents-Setup-1.0.31.exe"
+          }
+        },
         {
           "version": "1.0.30",
           "notes": {
@@ -59,7 +72,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.28",
+      "version": "0.8.29",
       "tier": "required",
       "label": {
         "ko": "SAP ABAP 도구",
@@ -73,6 +86,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.29",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.29.exe",
+            "sizeMb": 224.4,
+            "sha256": "f141931566937c3b390f5bb44fcbc36a1aeb4a17cd6d35e79ab756ec62879bd8",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-abap-v0.8.29/U4A-AI-Agents-SAP-ABAP-Agent-Setup-v0.8.29.exe"
+          }
+        },
         {
           "version": "0.8.28",
           "notes": {
@@ -157,7 +183,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.39",
+      "version": "0.8.40",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 도구",
@@ -171,6 +197,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.40",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.40.exe",
+            "sizeMb": 119,
+            "sha256": "290eddfc6b5b1ba6af5341092e740054d5feb3a14ab33907bf19caedf4051a7f",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.40/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.40.exe"
+          }
+        },
         {
           "version": "0.8.39",
           "notes": {
@@ -206,7 +245,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.2.39",
+      "version": "0.2.40",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 디버거 도구",
@@ -220,6 +259,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.2.40",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.40.exe",
+            "sizeMb": 110,
+            "sha256": "377fec366d055327dbec13257e8159fe11a5707996643656fc740373d612f6a1",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-debugger-v0.2.40/U4A-AI-Agents-SAP-ADT-Debugger-Agent-Setup-v0.2.40.exe"
+          }
+        },
         {
           "version": "0.2.39",
           "notes": {
@@ -304,7 +356,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.3",
+      "version": "0.1.4",
       "tier": "required",
       "label": {
         "ko": "SAP 지식 도구",
@@ -318,6 +370,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.4",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.4.exe",
+            "sizeMb": 25.4,
+            "sha256": "ad37535ece1ab0830bd488e408feeb550391f85f591255975e5c0f7c0a61356a",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.4/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.4.exe"
+          }
+        },
         {
           "version": "0.1.3",
           "notes": {
@@ -353,7 +418,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.3",
+      "version": "0.1.4",
       "tier": "required",
       "label": {
         "ko": "U4A 실행 환경 도구",
@@ -367,6 +432,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.4",
+          "notes": {
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.4.exe",
+            "sizeMb": 25.4,
+            "sha256": "7abf9effe80efd8982d0e47f76432f522993ee7b968d93f9a8a85ccf791c84db",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.4/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.4.exe"
+          }
+        },
         {
           "version": "0.1.3",
           "notes": {
@@ -438,7 +516,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.30",
+      "version": "1.0.31",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -452,16 +530,16 @@
       },
       "versions": [
         {
-          "version": "1.0.30",
+          "version": "1.0.31",
           "notes": {
-            "ko": "앱 안에서 새 버전을 확인하고 단추 하나로 앱과 도구를 함께 올립니다. 처음 설치한 PC에서는 앱을 연 뒤 [도구 모두 설치]를 한 번 누르면 됩니다. 1.0.29 이하를 쓰던 PC는 이 앱을 한 번 직접 설치해 주세요. 그다음부터는 앱이 알려 줍니다.",
-            "en": "The app now checks for new versions and upgrades itself and its tools with one button. On a new PC, open the app and press [Install all tools] once. If you use 1.0.29 or earlier, install this app once by hand; after that the app tells you about new versions."
+            "ko": "Windows 환경변수에 키를 넣은 뒤에는 앱만 다시 실행하면 됩니다. 사내 AI 서버의 키가 없으면 설정 화면에서 알려 줍니다. 에이전트는 긴 조회 결과가 잘렸을 때 그 사실을 알고 다시 찾으며, U4A와 USP 프로젝트에서도 SAP 설정(IMG) 문서를 찾아볼 수 있습니다. 새로 만든 ABAP 프로그램을 저장할 때 생기던 잠금 오류와 화면 점검의 오류를 고쳤습니다.",
+            "en": "After you set a key in a Windows environment variable, you only need to restart the app. Settings now tells you when the key of the in-house AI server is missing. The agent is told when a long result was cut so it can look again, and it can use the SAP customizing (IMG) documentation in U4A and USP projects too. Fixed a lock error when saving a newly created ABAP program, and errors in the screen check."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.30-1.u4aupgrade",
-            "sizeMb": 1079.8,
-            "sha256": "c6700cab17079637ba58e333e9c870c4ab22e934ba5bdf8a8ff2cfba7d16014b",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-1/U4A-AI-Agents-Upgrade-1.0.30-1.u4aupgrade"
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.31-2.u4aupgrade",
+            "sizeMb": 1079.9,
+            "sha256": "8976a29b895f1410648c969e7baac95fbd366ced54560ed039ddf41fb4d9ba99",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-2/U4A-AI-Agents-Upgrade-1.0.31-2.u4aupgrade"
           }
         }
       ]
