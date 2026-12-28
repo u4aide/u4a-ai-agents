@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repository": "https://github.com/u4aide/u4a-ai-agents",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "plugins": [
     {
       "id": "u4a-ai-agents-app",
@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.32",
+      "version": "1.0.36",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.36",
+          "notes": {
+            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
+            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.36.exe",
+            "sizeMb": 449.2,
+            "sha256": "f2fafada62f982b813b597a33570af2eb7caaf2e858d9bcacc55bb4f5b3341cb",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.36/U4A-AI-Agents-Setup-1.0.36.exe"
+          }
+        },
         {
           "version": "1.0.32",
           "notes": {
@@ -160,7 +173,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.9.12",
+      "version": "0.9.13",
       "tier": "required",
       "label": {
         "ko": "SAP UI5 도구",
@@ -174,6 +187,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.9.13",
+          "notes": {
+            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
+            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.13.exe",
+            "sizeMb": 42,
+            "sha256": "1b19029a7bd81522a1840af9b90425a45dd7db6dcfa3457bf5a3c86e55e16b8b",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-ui5-v0.9.13/U4A-AI-Agents-SAP-UI5-Agent-Setup-v0.9.13.exe"
+          }
+        },
         {
           "version": "0.9.12",
           "notes": {
@@ -209,7 +235,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.41",
+      "version": "0.8.42",
       "tier": "required",
       "label": {
         "ko": "SAP ADT 도구",
@@ -223,6 +249,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.42",
+          "notes": {
+            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
+            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.42.exe",
+            "sizeMb": 119,
+            "sha256": "7275ab6c4d644956d1b34d5dea27724291ffd7acc11cff7a8a78a6062e9b3a12",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-adt-v0.8.42/U4A-AI-Agents-SAP-ADT-Agent-Setup-v0.8.42.exe"
+          }
+        },
         {
           "version": "0.8.41",
           "notes": {
@@ -395,7 +434,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.5",
+      "version": "0.1.6",
       "tier": "required",
       "label": {
         "ko": "SAP 지식 도구",
@@ -409,6 +448,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.6",
+          "notes": {
+            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
+            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.6.exe",
+            "sizeMb": 25.5,
+            "sha256": "8eb1f17194e141c6030631714bff2d4cd1aa8e5a7576aca8df2e4f73607eb5f0",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-knowledge-v0.1.6/U4A-AI-Agents-SAP-Knowledge-Agent-Setup-v0.1.6.exe"
+          }
+        },
         {
           "version": "0.1.5",
           "notes": {
@@ -568,7 +620,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.32",
+      "version": "1.0.36",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -582,16 +634,16 @@
       },
       "versions": [
         {
-          "version": "1.0.32",
+          "version": "1.0.36",
           "notes": {
-            "ko": "SAP 응답이 느릴 때 에이전트가 \"사용자가 거부했다\"고 잘못 알고 작업을 멈추던 문제를 고쳤습니다. 대화가 길어져 앞부분이 요약된 뒤에도 에이전트가 필요한 설명서와 스킬을 다시 읽고, ABAP 코드를 쓰기 전에 관련 문서를 먼저 봅니다. 다른 사람이 바꾼 클래스를 옛 내용으로 덮어쓰지 않도록 막습니다. 표에서 고르거나 누른 줄을 서버가 알아내는 방법의 안내를 바로잡았습니다. ABAP 도움말에 빠져 있던 문서 487개를 채우고, 구문 이름으로도 찾습니다. Claude 가 스킬 문서에서 내용을 찾을 때 승인을 묻지 않습니다. Antigravity 모델의 사용량이 다시 표시되고, 에이전트가 작업하는 동안 워크스페이스에 나오는 표시를 새로 꾸몄습니다.",
-            "en": "Fixed the agent stopping with \"rejected by the user\" when SAP was slow to answer. After a long conversation has been summarized, the agent reads the manuals and skills it needs again, and it looks up the related documentation before it writes ABAP code. A class changed by someone else is no longer overwritten with an older version. Corrected the guidance on how the server learns which table row was selected or pressed. Added 487 missing pages to the ABAP help, which now also finds statements by name. Claude searches the skill documents without asking for approval. Usage of Antigravity models is shown again, and the display over the workspace while the agent works has a new look."
+            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
+            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.32-3.u4aupgrade",
-            "sizeMb": 1081,
-            "sha256": "abae33748917587720855eb9253a5d3e18d608b4ec87cc70518187ebfb451750",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-3/U4A-AI-Agents-Upgrade-1.0.32-3.u4aupgrade"
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.36-4.u4aupgrade",
+            "sizeMb": 1081.8,
+            "sha256": "df15b30e7594568c4628ed3bacc66ad6bb5c23ccf14010748bbe36848b9cd24f",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-4/U4A-AI-Agents-Upgrade-1.0.36-4.u4aupgrade"
           }
         }
       ]
