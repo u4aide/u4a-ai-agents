@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repository": "https://github.com/u4aide/u4a-ai-agents",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "plugins": [
     {
       "id": "u4a-ai-agents-app",
@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.36",
+      "version": "1.0.37",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.37",
+          "notes": {
+            "ko": "설계 프로젝트를 크게 고쳤습니다. 엑셀·파워포인트·워드·PDF 문서를 그대로 첨부하고, 이전 설계서를 가져와 고칠 수 있습니다. 설계는 흐름과 범위, 화면, 기능과 개발의 세 단계로 나눠 쓰고 단계마다 확인을 받습니다. Files 의 [설계 내려받기]는 파일을 고르지 않아도 글, 화면 그림, 흐름도를 모아 엑셀·파워포인트·워드·PDF 한 파일로 만들어 줍니다(세 단계를 다 쓴 뒤에 눌립니다). 설계서의 테이블 항목은 \"테이블(Database)\"로 바뀌어 표준 테이블과 CBO 테이블을 구분해 적습니다. 화면에서 요소를 골라 짧게 고쳐 달라고 하면 고른 곳만 바꾸고, 옆 요소가 밀리거나 글자가 잘리면 알려 줍니다. 설치한 앱에서도 Claude 를 고를 수 있습니다. USP 앱의 기술 문서와 변경 기록이 SAP 서버에 남아 다음 수정 때 먼저 읽힙니다. 새 대화를 열면 오른쪽 화면이 접힌 상태로 시작합니다. 앱을 보지 않는 동안 승인을 기다리면 다시 알려 줍니다. 페이지가 끝까지 열리지 않을 때 에이전트가 멈춰 있던 문제를 고쳤습니다.",
+            "en": "Design projects are much improved. Excel, PowerPoint, Word and PDF documents are attached as they are, and an earlier design can be brought in and changed. A design is written in three steps (flow and scope, screens, functions and development) with your confirmation at each. The design download in Files needs no file to be picked: it gathers the text, the screen pictures and the flow map into one Excel, PowerPoint, Word or PDF file, once all three steps are written. The table section of a design is now \"테이블(Database)\" and tells standard tables from customer tables. When you pick an element on a screen and ask for a small change, only that element changes, and you are told when neighbours would move or text would be cut. Claude can be chosen in the installed app. The technical document and change log of a USP application are kept on the SAP server and read before the next change. A new conversation starts with the right panel closed. The app reminds you when an approval is waiting while you are away. Fixed the agent waiting forever on a page that never finishes loading."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.37.exe",
+            "sizeMb": 449.2,
+            "sha256": "bac042a61b70746d7a0a7ba0beef548a73c40ade52691311c64edb41327eaade",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.37/U4A-AI-Agents-Setup-1.0.37.exe"
+          }
+        },
         {
           "version": "1.0.36",
           "notes": {
@@ -620,7 +633,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.36",
+      "version": "1.0.37",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -634,16 +647,16 @@
       },
       "versions": [
         {
-          "version": "1.0.36",
+          "version": "1.0.37",
           "notes": {
-            "ko": "저장할 때 다른 사람이 먼저 바꾼 내용을 덮어쓰지 않도록, 에이전트가 새로 만드는 화면이 저장 전에 최신 값을 다시 비교합니다. 에이전트가 저장 결과를 SAP 의 변경 기록까지 읽어, 요청하지 않은 필드가 바뀌었으면 함께 알려 줍니다. 만든 화면을 PC 와 휴대폰 폭에서 함께 재어 잘리거나 눌린 칸을 찾습니다. USP 앱 안에 다른 USP 앱을 끼워 넣거나 UI5 를 쓰지 않는 화면도 만들 수 있습니다. 표준 함수와 테이블을 찾을 때 관련된 함수와 텍스트 테이블, 고정값을 함께 보여 줍니다. Claude 로그인이 가끔 풀리던 문제를 고치고 Claude 사용량을 다시 표시합니다. 앱 아이콘과 워크스페이스 연결 표시를 새로 바꿨습니다. USP 프로젝트에도 설계서를 첨부해 화면을 만들거나 바뀐 곳만 고칠 수 있습니다. 앱 메뉴의 \"로그 다운로드\"로 이 PC 의 기록을 압축 파일 하나로 저장해 보낼 수 있습니다. 처음 쓰는 분을 위한 \"처음 사용 방법\"을 서버 연결 화면, 설정 화면, 앱 메뉴에서 볼 수 있습니다. 설계서를 내려받으면 저장된 폴더가 열립니다. 설계서가 있는 프로젝트에서 작은 수정만 요청했을 때 다음 화면까지 만들던 문제를 고쳤습니다. 처음 설치하면 다크 테마로 시작합니다.",
-            "en": "New screens made by the agent compare with the latest values before saving, so that a change somebody else made first is not overwritten. After a save the agent also reads SAP's change records and tells which other fields changed besides the requested ones. Screens are measured at a PC and a phone width to find fields that are cut off or squeezed. USP applications can contain other USP applications, and pages without UI5 are possible. Searches for standard functions and tables also show related functions, text tables and fixed values. Fixed the Claude login being lost now and then, and Claude usage is shown again. The app icon and the workspace link badge are new. A design specification can be attached to USP projects too, to build a screen or to change only what the new version changed. \"로그 다운로드\" (log download) in the app menu saves the logs of this PC as one zip file that can be sent to us. A first-use guide opens from the server screen, the settings and the app menu. The folder opens after a design document is downloaded. A small change request in a project with a design specification no longer goes on to build the next screen. A new installation starts with the dark theme."
+            "ko": "설계 프로젝트를 크게 고쳤습니다. 엑셀·파워포인트·워드·PDF 문서를 그대로 첨부하고, 이전 설계서를 가져와 고칠 수 있습니다. 설계는 흐름과 범위, 화면, 기능과 개발의 세 단계로 나눠 쓰고 단계마다 확인을 받습니다. Files 의 [설계 내려받기]는 파일을 고르지 않아도 글, 화면 그림, 흐름도를 모아 엑셀·파워포인트·워드·PDF 한 파일로 만들어 줍니다(세 단계를 다 쓴 뒤에 눌립니다). 설계서의 테이블 항목은 \"테이블(Database)\"로 바뀌어 표준 테이블과 CBO 테이블을 구분해 적습니다. 화면에서 요소를 골라 짧게 고쳐 달라고 하면 고른 곳만 바꾸고, 옆 요소가 밀리거나 글자가 잘리면 알려 줍니다. 설치한 앱에서도 Claude 를 고를 수 있습니다. USP 앱의 기술 문서와 변경 기록이 SAP 서버에 남아 다음 수정 때 먼저 읽힙니다. 새 대화를 열면 오른쪽 화면이 접힌 상태로 시작합니다. 앱을 보지 않는 동안 승인을 기다리면 다시 알려 줍니다. 페이지가 끝까지 열리지 않을 때 에이전트가 멈춰 있던 문제를 고쳤습니다.",
+            "en": "Design projects are much improved. Excel, PowerPoint, Word and PDF documents are attached as they are, and an earlier design can be brought in and changed. A design is written in three steps (flow and scope, screens, functions and development) with your confirmation at each. The design download in Files needs no file to be picked: it gathers the text, the screen pictures and the flow map into one Excel, PowerPoint, Word or PDF file, once all three steps are written. The table section of a design is now \"테이블(Database)\" and tells standard tables from customer tables. When you pick an element on a screen and ask for a small change, only that element changes, and you are told when neighbours would move or text would be cut. Claude can be chosen in the installed app. The technical document and change log of a USP application are kept on the SAP server and read before the next change. A new conversation starts with the right panel closed. The app reminds you when an approval is waiting while you are away. Fixed the agent waiting forever on a page that never finishes loading."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.36-4.u4aupgrade",
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.37-5.u4aupgrade",
             "sizeMb": 1081.8,
-            "sha256": "df15b30e7594568c4628ed3bacc66ad6bb5c23ccf14010748bbe36848b9cd24f",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-4/U4A-AI-Agents-Upgrade-1.0.36-4.u4aupgrade"
+            "sha256": "8d2593e534d607630710df6811ca69fddc8c56c509537b3c98f2b5a528666bce",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-5/U4A-AI-Agents-Upgrade-1.0.37-5.u4aupgrade"
           }
         }
       ]
