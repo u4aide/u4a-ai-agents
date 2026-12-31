@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.42",
+      "version": "1.0.43",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.43",
+          "notes": {
+            "ko": "AI 가 작업하는 동안 같은 앱을 새 창에서 열면 그 창까지 '작업 중'으로 막히던 것을 고쳤습니다. 이제 AI 가 일하는 창에만 표시됩니다. PC 의 보안 설정이나 백신이 AI 의 명령을 막았을 때 까닭을 찾을 수 있게 더 자세한 기록을 남깁니다. 작업이 막히면 로그를 내보내 보내 주세요. 1.0.42 에서 바뀐 것: 업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다. 1.0.41 에서 바뀐 것: 입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다.",
+            "en": "While the AI works, opening the same application in a new window no longer blocks that window too: only the window the AI works in is marked as in use. When the security settings or the antivirus of the PC block a command of the AI, the app now records more about the reason. If your work gets blocked, please export the logs and send them to us. Changed in 1.0.42: Fixed an update that did not finish and went back to the previous version. Changed in 1.0.41: GPT-6.3 Astra can also be chosen in the model list under the prompt box. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.43.exe",
+            "sizeMb": 449.3,
+            "sha256": "26866426f87b64c23630cff0afde06c2038e7b0a21bb35d7b8a4f4613b497262",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.43/U4A-AI-Agents-Setup-1.0.43.exe"
+          }
+        },
         {
           "version": "1.0.42",
           "notes": {
@@ -763,7 +776,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.42",
+      "version": "1.0.43",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -777,16 +790,16 @@
       },
       "versions": [
         {
-          "version": "1.0.42",
+          "version": "1.0.43",
           "notes": {
-            "ko": "업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다. 1.0.40 이나 1.0.41 로 업데이트하다가 이전 버전으로 돌아간 분은 이 버전으로 다시 업데이트해 주세요. 1.0.41 에서 바뀐 것: 입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
-            "en": "Fixed an update that did not finish and went back to the previous version. If your update to 1.0.40 or 1.0.41 went back, please update again to this version. Changed in 1.0.41: GPT-6.3 Astra can also be chosen in the model list under the prompt box. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
+            "ko": "AI 가 작업하는 동안 같은 앱을 새 창에서 열면 그 창까지 '작업 중'으로 막히던 것을 고쳤습니다. 이제 AI 가 일하는 창에만 표시됩니다. PC 의 보안 설정이나 백신이 AI 의 명령을 막았을 때 까닭을 찾을 수 있게 더 자세한 기록을 남깁니다. 작업이 막히면 로그를 내보내 보내 주세요. 1.0.42 에서 바뀐 것: 업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다. 1.0.41 에서 바뀐 것: 입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다.",
+            "en": "While the AI works, opening the same application in a new window no longer blocks that window too: only the window the AI works in is marked as in use. When the security settings or the antivirus of the PC block a command of the AI, the app now records more about the reason. If your work gets blocked, please export the logs and send them to us. Changed in 1.0.42: Fixed an update that did not finish and went back to the previous version. Changed in 1.0.41: GPT-6.3 Astra can also be chosen in the model list under the prompt box. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.42-10.u4aupgrade",
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.43-11.u4aupgrade",
             "sizeMb": 1081.9,
-            "sha256": "fa658787b421d13eca72090bf04b587b08caf5fdba39a155d6b86e19a0c6185c",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-10/U4A-AI-Agents-Upgrade-1.0.42-10.u4aupgrade"
+            "sha256": "227875779beff8d6002dc42be38c63159ab4fe48101481394a78761f407cbf76",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-11/U4A-AI-Agents-Upgrade-1.0.43-11.u4aupgrade"
           }
         }
       ]
