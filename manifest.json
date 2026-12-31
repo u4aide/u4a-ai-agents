@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.39",
+      "version": "1.0.40",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.40",
+          "notes": {
+            "ko": "설정의 에이전트에서 Codex 를 고를 수 있습니다. 본인의 ChatGPT 계정으로 로그인하고 GPT-6.3 Astra 모델로 씁니다. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요). SAP 에 접속하지 못할 때 그 이유를 AI 가 정확히 알려 줍니다.",
+            "en": "Codex can now be chosen on the agent page in Settings. Sign in with your own ChatGPT account and use the GPT-6.3 Astra model. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools now connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together). When SAP cannot be reached, the AI now names the reason."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.40.exe",
+            "sizeMb": 449.3,
+            "sha256": "9497cb8487873f53aa5de49581ea34d958edf18f3525192039069e440ffac2e4",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.40/U4A-AI-Agents-Setup-1.0.40.exe"
+          }
+        },
         {
           "version": "1.0.39",
           "notes": {
@@ -724,7 +737,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.39",
+      "version": "1.0.40",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -738,16 +751,16 @@
       },
       "versions": [
         {
-          "version": "1.0.39",
+          "version": "1.0.40",
           "notes": {
-            "ko": "SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요). SAP 에 접속하지 못할 때 그 이유를 AI 가 정확히 알려 줍니다. 1.0.38 에서 바뀐 것: 프로젝트를 새 창으로 띄울 수 있습니다. 왼쪽 목록에서 프로젝트를 새 창으로 열면 대화와 화면, 파일이 그대로 옮겨 가고, 여러 창에서 AI 에게 동시에 일을 시킬 수 있습니다. 창마다 모델을 따로 고르고 Browser 도 따로 씁니다(새 창의 Browser 는 SAP 로그인을 한 번 합니다). 띄울 수 있는 창 수는 PC 메모리에 따라 1~3개입니다. 왼쪽 목록은 프로젝트마다 선으로 나뉘고, 새 창으로 열린 프로젝트에는 아이콘이 붙습니다. 설정의 에이전트 화면은 U4A AI 와 Codex 로 나뉘었고, U4A AI 서버 키는 입력하지 않고 U4A Workspace 에서 받습니다(Workspace 를 최신으로 올려 주세요). 프롬프트에 이미지를 붙여넣을 수 있고, 설정에서 대화창 애니메이션을 끌 수 있으며, Esc 로 설정에서 뒤로 갑니다. AI 가 일하는 동안에도 Workspace 의 새 창과 T-CODE 입력은 쓸 수 있습니다. 화면이 띄우는 알림은 앱 창으로 보입니다. AI 는 인쇄물이 종이에 어떻게 나오는지 보고 확인하고, 휴대폰 화면을 손가락으로 누르듯 시험하며, 고치기 전과 후의 열 너비와 잘린 값을 알려 줍니다. 저장을 허용할 때 저장될 값이 먼저 보입니다. 두 창이 같은 번호를 쓸 때 다른 창이 저장한 줄까지 지우던 것, 중단점에서 45초를 기다리던 것, 특수한 줄바꿈이 든 글에서 멈추던 것을 고쳤습니다.",
-            "en": "The app and its tools now connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together). When SAP cannot be reached, the AI now names the reason. Changed in 1.0.38: A project can be opened in its own window. Open it from the list on the left and its conversation, screen and files move along, and the AI can work in several windows at the same time. Each window has its own model and its own Browser (the Browser of a new window signs in to SAP once). How many windows can be open follows the memory of the PC, from one to three. The list on the left separates projects with a line, and a project open in its own window carries an icon. The agent page in Settings is split into U4A AI and Codex, and the key of the U4A AI server now comes from the U4A Workspace instead of being typed (please update the Workspace). Images can be pasted into the prompt, the animation of the conversation can be switched off in Settings, and Esc goes back in Settings. While the AI works, New Window and the T-CODE field of the Workspace stay usable. Messages a page opens show inside the app. The AI sees how a printout looks on paper, presses phone screens as a finger does, and reports column widths before and after a change and values that are cut. When you allow a save, the values being saved come first. Fixed: rows saved by another window being deleted when both used the same number, a 45-second wait at a breakpoint, and a hang on texts with a special line break."
+            "ko": "설정의 에이전트에서 Codex 를 고를 수 있습니다. 본인의 ChatGPT 계정으로 로그인하고 GPT-6.3 Astra 모델로 씁니다. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요). SAP 에 접속하지 못할 때 그 이유를 AI 가 정확히 알려 줍니다.",
+            "en": "Codex can now be chosen on the agent page in Settings. Sign in with your own ChatGPT account and use the GPT-6.3 Astra model. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools now connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together). When SAP cannot be reached, the AI now names the reason."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.39-7.u4aupgrade",
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.40-8.u4aupgrade",
             "sizeMb": 1081.9,
-            "sha256": "19a83d330de2c552c2a196990050fb6e8eb4c5327b94d5cac19cf3d31ee5231f",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-7/U4A-AI-Agents-Upgrade-1.0.39-7.u4aupgrade"
+            "sha256": "ed98298dc72ef9d8d3176b8916ed668780418b524d1e78bddc4d6793e01f02b3",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-8/U4A-AI-Agents-Upgrade-1.0.40-8.u4aupgrade"
           }
         }
       ]
