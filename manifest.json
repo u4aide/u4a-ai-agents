@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.41",
+      "version": "1.0.42",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.42",
+          "notes": {
+            "ko": "업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다. 1.0.40 이나 1.0.41 로 업데이트하다가 이전 버전으로 돌아간 분은 이 버전으로 다시 업데이트해 주세요. 1.0.41 에서 바뀐 것: 입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
+            "en": "Fixed an update that did not finish and went back to the previous version. If your update to 1.0.40 or 1.0.41 went back, please update again to this version. Changed in 1.0.41: GPT-6.3 Astra can also be chosen in the model list under the prompt box. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.42.exe",
+            "sizeMb": 449.3,
+            "sha256": "a2c71a286c8db8c16a389fc0db149cf181a5bd09495821f2a1d22ffaecd7f261",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.42/U4A-AI-Agents-Setup-1.0.42.exe"
+          }
+        },
         {
           "version": "1.0.41",
           "notes": {
@@ -750,7 +763,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.41",
+      "version": "1.0.42",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -764,16 +777,16 @@
       },
       "versions": [
         {
-          "version": "1.0.41",
+          "version": "1.0.42",
           "notes": {
-            "ko": "입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 1.0.40 에는 이 목록에 나오지 않았습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 새 대화를 열 때마다 한도를 더 쓰므로 하던 대화에서 이어서 시키는 것이 좋습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
-            "en": "GPT-6.3 Astra can now also be chosen in the model list under the prompt box, where 1.0.40 did not show it. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Every new conversation uses some of that limit, so it is better to carry on in the same one. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
+            "ko": "업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다. 1.0.40 이나 1.0.41 로 업데이트하다가 이전 버전으로 돌아간 분은 이 버전으로 다시 업데이트해 주세요. 1.0.41 에서 바뀐 것: 입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
+            "en": "Fixed an update that did not finish and went back to the previous version. If your update to 1.0.40 or 1.0.41 went back, please update again to this version. Changed in 1.0.41: GPT-6.3 Astra can also be chosen in the model list under the prompt box. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.41-9.u4aupgrade",
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.42-10.u4aupgrade",
             "sizeMb": 1081.9,
-            "sha256": "2f865ce63f7bfc4521f3e83be6bdd80bf0590f6f2cded4c98dccd79596b881ef",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-9/U4A-AI-Agents-Upgrade-1.0.41-9.u4aupgrade"
+            "sha256": "fa658787b421d13eca72090bf04b587b08caf5fdba39a155d6b86e19a0c6185c",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-10/U4A-AI-Agents-Upgrade-1.0.42-10.u4aupgrade"
           }
         }
       ]
