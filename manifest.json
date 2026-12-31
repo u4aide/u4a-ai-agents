@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.40",
+      "version": "1.0.41",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.41",
+          "notes": {
+            "ko": "입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 1.0.40 에는 이 목록에 나오지 않았습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 새 대화를 열 때마다 한도를 더 쓰므로 하던 대화에서 이어서 시키는 것이 좋습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
+            "en": "GPT-6.3 Astra can now also be chosen in the model list under the prompt box, where 1.0.40 did not show it. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Every new conversation uses some of that limit, so it is better to carry on in the same one. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.41.exe",
+            "sizeMb": 449.3,
+            "sha256": "d827833d993bc5e5171131b752f8b7bb6b6822629ac62b014fe13ff1f6cba22d",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.41/U4A-AI-Agents-Setup-1.0.41.exe"
+          }
+        },
         {
           "version": "1.0.40",
           "notes": {
@@ -737,7 +750,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.40",
+      "version": "1.0.41",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -751,16 +764,16 @@
       },
       "versions": [
         {
-          "version": "1.0.40",
+          "version": "1.0.41",
           "notes": {
-            "ko": "설정의 에이전트에서 Codex 를 고를 수 있습니다. 본인의 ChatGPT 계정으로 로그인하고 GPT-6.3 Astra 모델로 씁니다. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요). SAP 에 접속하지 못할 때 그 이유를 AI 가 정확히 알려 줍니다.",
-            "en": "Codex can now be chosen on the agent page in Settings. Sign in with your own ChatGPT account and use the GPT-6.3 Astra model. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Changed in 1.0.39: The app and its tools now connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together). When SAP cannot be reached, the AI now names the reason."
+            "ko": "입력창 아래 모델 목록에서도 GPT-6.3 Astra 를 고를 수 있습니다. 1.0.40 에는 이 목록에 나오지 않았습니다. 먼저 설정의 에이전트에서 Codex 를 누르고 본인의 ChatGPT 계정으로 로그인해 주세요. 아직 시험용이며, 요금은 따로 없지만 본인 ChatGPT 구독의 사용 한도를 빨리 쓸 수 있습니다. 새 대화를 열 때마다 한도를 더 쓰므로 하던 대화에서 이어서 시키는 것이 좋습니다. 1.0.39 에서 바뀐 것: SAP 서버의 보안 인증서가 만료됐거나 아직 설치되지 않았어도 연결한 SAP 서버에는 접속합니다(앱과 도구를 함께 올려 주세요).",
+            "en": "GPT-6.3 Astra can now also be chosen in the model list under the prompt box, where 1.0.40 did not show it. First open the agent page in Settings, press Codex and sign in with your own ChatGPT account. It is still a trial, and it can use up the limit of your own ChatGPT subscription quickly. Every new conversation uses some of that limit, so it is better to carry on in the same one. Changed in 1.0.39: The app and its tools connect to the SAP server you are connected to even when its certificate has expired or is not installed yet (please update the app and the tools together)."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.40-8.u4aupgrade",
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.41-9.u4aupgrade",
             "sizeMb": 1081.9,
-            "sha256": "ed98298dc72ef9d8d3176b8916ed668780418b524d1e78bddc4d6793e01f02b3",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-8/U4A-AI-Agents-Upgrade-1.0.40-8.u4aupgrade"
+            "sha256": "2f865ce63f7bfc4521f3e83be6bdd80bf0590f6f2cded4c98dccd79596b881ef",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-9/U4A-AI-Agents-Upgrade-1.0.41-9.u4aupgrade"
           }
         }
       ]
