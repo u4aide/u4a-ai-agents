@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repository": "https://github.com/u4aide/u4a-ai-agents",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "plugins": [
     {
       "id": "u4a-ai-agents-app",
@@ -10,7 +10,7 @@
         "ko": "1번 · U4A AI Agents 앱 설치",
         "en": "Step 1 · Install the U4A AI Agents app"
       },
-      "version": "1.0.44",
+      "version": "1.0.45",
       "tier": "required",
       "label": {
         "ko": "U4A AI Agents 앱",
@@ -24,6 +24,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "1.0.45",
+          "notes": {
+            "ko": "AI 가 일하는 동안에도 왼쪽 프로젝트 목록을 쓸 수 있습니다(같은 창에서는 다른 프로젝트로 옮기지 않고, 새 창으로는 열 수 있습니다). 고른 프로젝트는 목록 맨 위에 고정되고, 상태 안내는 오른쪽 아래 알림 자리에 나옵니다. 두 창에서 함께 작업할 때의 승인, SAP GUI, 디버거, 미리보기 문제를 고쳤습니다. 승인 창의 첫 줄이 무엇을 하려는지 쉬운 말로 나옵니다. 답이 끝나면 이어서 물을 만한 질문을 보여 줍니다. DeepSeek 모델이 새 판(1214)으로 바뀌었습니다. ChatGPT 계정 연결에서 Luna, Sol, Astra 모델을 고를 수 있습니다. SAP GUI 가 꺼져 있는데 실행 중이라고 하던 문제와, 소스 검색에서 일부 검색식이 거절되던 문제를 고쳤습니다.",
+            "en": "The project list on the left stays usable while the AI works (the same window does not move to another project; a new window can be opened). The chosen project is pinned to the top of the list, and status notes appear in the corner at the bottom right. Fixed approvals, SAP GUI, the debugger and the preview when two windows work at once. The first line of an approval now says in plain words what is about to happen. After an answer, the app suggests what to ask next. The DeepSeek model moved to its new build (1214). The ChatGPT account connection now offers the Luna, Sol and Astra models. Fixed SAP GUI being reported as running when it was closed, and some search patterns being refused in source search."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Setup-1.0.45.exe",
+            "sizeMb": 449.4,
+            "sha256": "8814c2fa3db7f490658ca9c4602651eed0f1170ea53dd8374ab0881713620fd6",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/app-v1.0.45/U4A-AI-Agents-Setup-1.0.45.exe"
+          }
+        },
         {
           "version": "1.0.44",
           "notes": {
@@ -541,7 +554,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.8.29",
+      "version": "0.8.30",
       "tier": "required",
       "label": {
         "ko": "SAP GUI 도구",
@@ -555,6 +568,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.8.30",
+          "notes": {
+            "ko": "AI 가 일하는 동안에도 왼쪽 프로젝트 목록을 쓸 수 있습니다(같은 창에서는 다른 프로젝트로 옮기지 않고, 새 창으로는 열 수 있습니다). 고른 프로젝트는 목록 맨 위에 고정되고, 상태 안내는 오른쪽 아래 알림 자리에 나옵니다. 두 창에서 함께 작업할 때의 승인, SAP GUI, 디버거, 미리보기 문제를 고쳤습니다. 승인 창의 첫 줄이 무엇을 하려는지 쉬운 말로 나옵니다. 답이 끝나면 이어서 물을 만한 질문을 보여 줍니다. DeepSeek 모델이 새 판(1214)으로 바뀌었습니다. ChatGPT 계정 연결에서 Luna, Sol, Astra 모델을 고를 수 있습니다. SAP GUI 가 꺼져 있는데 실행 중이라고 하던 문제와, 소스 검색에서 일부 검색식이 거절되던 문제를 고쳤습니다.",
+            "en": "The project list on the left stays usable while the AI works (the same window does not move to another project; a new window can be opened). The chosen project is pinned to the top of the list, and status notes appear in the corner at the bottom right. Fixed approvals, SAP GUI, the debugger and the preview when two windows work at once. The first line of an approval now says in plain words what is about to happen. After an answer, the app suggests what to ask next. The DeepSeek model moved to its new build (1214). The ChatGPT account connection now offers the Luna, Sol and Astra models. Fixed SAP GUI being reported as running when it was closed, and some search patterns being refused in source search."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.30.exe",
+            "sizeMb": 53.9,
+            "sha256": "2f8edf2b9955413e4cc62601a952c804ba403c38974f901cb29536978183fca5",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-sap-gui-v0.8.30/U4A-AI-Agents-SAP-GUI-Agent-Setup-v0.8.30.exe"
+          }
+        },
         {
           "version": "0.8.29",
           "notes": {
@@ -678,7 +704,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.5",
+      "version": "0.1.6",
       "tier": "required",
       "label": {
         "ko": "U4A 실행 환경 도구",
@@ -692,6 +718,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.6",
+          "notes": {
+            "ko": "AI 가 일하는 동안에도 왼쪽 프로젝트 목록을 쓸 수 있습니다(같은 창에서는 다른 프로젝트로 옮기지 않고, 새 창으로는 열 수 있습니다). 고른 프로젝트는 목록 맨 위에 고정되고, 상태 안내는 오른쪽 아래 알림 자리에 나옵니다. 두 창에서 함께 작업할 때의 승인, SAP GUI, 디버거, 미리보기 문제를 고쳤습니다. 승인 창의 첫 줄이 무엇을 하려는지 쉬운 말로 나옵니다. 답이 끝나면 이어서 물을 만한 질문을 보여 줍니다. DeepSeek 모델이 새 판(1214)으로 바뀌었습니다. ChatGPT 계정 연결에서 Luna, Sol, Astra 모델을 고를 수 있습니다. SAP GUI 가 꺼져 있는데 실행 중이라고 하던 문제와, 소스 검색에서 일부 검색식이 거절되던 문제를 고쳤습니다.",
+            "en": "The project list on the left stays usable while the AI works (the same window does not move to another project; a new window can be opened). The chosen project is pinned to the top of the list, and status notes appear in the corner at the bottom right. Fixed approvals, SAP GUI, the debugger and the preview when two windows work at once. The first line of an approval now says in plain words what is about to happen. After an answer, the app suggests what to ask next. The DeepSeek model moved to its new build (1214). The ChatGPT account connection now offers the Luna, Sol and Astra models. Fixed SAP GUI being reported as running when it was closed, and some search patterns being refused in source search."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Runtime-Agent-Setup-v0.1.6.exe",
+            "sizeMb": 25.4,
+            "sha256": "c19b8c2c2ab4f56cef9b9e9ffb87b3abf36d1bb3cae63319f57c1e68d4607725",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-runtime-v0.1.6/U4A-AI-Agents-Runtime-Agent-Setup-v0.1.6.exe"
+          }
+        },
         {
           "version": "0.1.5",
           "notes": {
@@ -753,7 +792,7 @@
         "ko": "2번 · 도구 (앱에서 한 번에 설치됩니다. 따로 받을 때만 여기서 받으세요)",
         "en": "Step 2 · Tools (the app installs them all at once; download here only to install them one by one)"
       },
-      "version": "0.1.1",
+      "version": "0.1.2",
       "tier": "required",
       "label": {
         "ko": "설계서 문서 도구",
@@ -767,6 +806,19 @@
         "os": "Windows 10/11 64-bit"
       },
       "versions": [
+        {
+          "version": "0.1.2",
+          "notes": {
+            "ko": "AI 가 일하는 동안에도 왼쪽 프로젝트 목록을 쓸 수 있습니다(같은 창에서는 다른 프로젝트로 옮기지 않고, 새 창으로는 열 수 있습니다). 고른 프로젝트는 목록 맨 위에 고정되고, 상태 안내는 오른쪽 아래 알림 자리에 나옵니다. 두 창에서 함께 작업할 때의 승인, SAP GUI, 디버거, 미리보기 문제를 고쳤습니다. 승인 창의 첫 줄이 무엇을 하려는지 쉬운 말로 나옵니다. 답이 끝나면 이어서 물을 만한 질문을 보여 줍니다. DeepSeek 모델이 새 판(1214)으로 바뀌었습니다. ChatGPT 계정 연결에서 Luna, Sol, Astra 모델을 고를 수 있습니다. SAP GUI 가 꺼져 있는데 실행 중이라고 하던 문제와, 소스 검색에서 일부 검색식이 거절되던 문제를 고쳤습니다.",
+            "en": "The project list on the left stays usable while the AI works (the same window does not move to another project; a new window can be opened). The chosen project is pinned to the top of the list, and status notes appear in the corner at the bottom right. Fixed approvals, SAP GUI, the debugger and the preview when two windows work at once. The first line of an approval now says in plain words what is about to happen. After an answer, the app suggests what to ask next. The DeepSeek model moved to its new build (1214). The ChatGPT account connection now offers the Luna, Sol and Astra models. Fixed SAP GUI being reported as running when it was closed, and some search patterns being refused in source search."
+          },
+          "download": {
+            "fileName": "U4A-AI-Agents-Design-Document-Agent-Setup-v0.1.2.exe",
+            "sizeMb": 31.4,
+            "sha256": "23412dce37a643ceec95aa5c244f286bbb9a833040847eb2c2afeead0043bb58",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/tool-u4a-design-doc-v0.1.2/U4A-AI-Agents-Design-Document-Agent-Setup-v0.1.2.exe"
+          }
+        },
         {
           "version": "0.1.1",
           "notes": {
@@ -789,7 +841,7 @@
         "ko": "인터넷이 안 되는 PC의 설치와 업그레이드",
         "en": "Install or upgrade a PC without internet"
       },
-      "version": "1.0.44",
+      "version": "1.0.45",
       "label": {
         "ko": "업그레이드 파일",
         "en": "Upgrade file"
@@ -803,16 +855,16 @@
       },
       "versions": [
         {
-          "version": "1.0.44",
+          "version": "1.0.45",
           "notes": {
-            "ko": "작은 글자를 잘못 읽을 수 있는 모델(DeepSeek)을 고른 채 그림을 붙이면 Claude 로 바꾸기를 권합니다. 단추를 누르면 붙인 그림과 쓰던 글을 그대로 둔 채 그 프로젝트의 모델만 바뀝니다. 설치나 업데이트, U4A Workspace 연결, AI 로그인에 실패하거나 요청이 시작되지 않으면 그 기록이 개발팀에 저절로 전달됩니다. 1.0.43 에서 바뀐 것: AI 가 작업하는 동안 같은 앱을 새 창에서 열면 그 창까지 '작업 중'으로 막히던 것을 고쳤습니다. PC 의 보안 설정이나 백신이 AI 의 명령을 막으면 까닭을 더 자세히 기록합니다. 1.0.42 에서 바뀐 것: 업데이트가 끝나지 않고 이전 버전으로 되돌아가던 문제를 고쳤습니다.",
-            "en": "When you attach a picture while a model that can misread small text (DeepSeek) is chosen, the app now recommends switching to Claude. One button changes only the model of that project and keeps the picture and your text. When an installation or update, the connection to the U4A Workspace or an AI sign-in fails, or a request does not start, the record is sent to the development team automatically. Changed in 1.0.43: While the AI works, opening the same application in a new window no longer blocks that window too. When the security settings or the antivirus of the PC block a command of the AI, the app records more about the reason. Changed in 1.0.42: Fixed an update that did not finish and went back to the previous version."
+            "ko": "AI 가 일하는 동안에도 왼쪽 프로젝트 목록을 쓸 수 있습니다(같은 창에서는 다른 프로젝트로 옮기지 않고, 새 창으로는 열 수 있습니다). 고른 프로젝트는 목록 맨 위에 고정되고, 상태 안내는 오른쪽 아래 알림 자리에 나옵니다. 두 창에서 함께 작업할 때의 승인, SAP GUI, 디버거, 미리보기 문제를 고쳤습니다. 승인 창의 첫 줄이 무엇을 하려는지 쉬운 말로 나옵니다. 답이 끝나면 이어서 물을 만한 질문을 보여 줍니다. DeepSeek 모델이 새 판(1214)으로 바뀌었습니다. ChatGPT 계정 연결에서 Luna, Sol, Astra 모델을 고를 수 있습니다. SAP GUI 가 꺼져 있는데 실행 중이라고 하던 문제와, 소스 검색에서 일부 검색식이 거절되던 문제를 고쳤습니다.",
+            "en": "The project list on the left stays usable while the AI works (the same window does not move to another project; a new window can be opened). The chosen project is pinned to the top of the list, and status notes appear in the corner at the bottom right. Fixed approvals, SAP GUI, the debugger and the preview when two windows work at once. The first line of an approval now says in plain words what is about to happen. After an answer, the app suggests what to ask next. The DeepSeek model moved to its new build (1214). The ChatGPT account connection now offers the Luna, Sol and Astra models. Fixed SAP GUI being reported as running when it was closed, and some search patterns being refused in source search."
           },
           "download": {
-            "fileName": "U4A-AI-Agents-Upgrade-1.0.44-12.u4aupgrade",
-            "sizeMb": 1081.9,
-            "sha256": "2a886c9e3510f2e0668fd89deacdcbcca13e0b201b67b9913c94087e803975d7",
-            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-12/U4A-AI-Agents-Upgrade-1.0.44-12.u4aupgrade"
+            "fileName": "U4A-AI-Agents-Upgrade-1.0.45-13.u4aupgrade",
+            "sizeMb": 1082,
+            "sha256": "c83e6bbc4b8825df0b3e65e2e6a09cc573a1f771774e6eeabe32d6d535165624",
+            "url": "https://github.com/u4aide/u4a-ai-agents/releases/download/set-13/U4A-AI-Agents-Upgrade-1.0.45-13.u4aupgrade"
           }
         }
       ]
